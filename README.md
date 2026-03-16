@@ -40,4 +40,4 @@ This project is licensed under the MIT License.
 3. Космопорт «Черезтерновый Кзвёздный»
 4. Дизайн-студия имени Слишком Известного Персонажа
 
-## Нас можно найти в [google.com].
+## Нас можно найти в [google.com](https://google.com).
